@@ -1,0 +1,6 @@
+| Metric        | Value     | Meaning                              |
+| ------------- | --------- | ------------------------------------ |
+| **Precision** | **0.893** | 89.3% of detections are correct      |
+| **Recall**    | **0.887** | 88.7% of actual objects are detected |
+| **mAP@50**    | **0.927** | **Very strong detection accuracy**   |
+| **mAP@50–95** | **0.628** | Good localization under strict IoU   |
